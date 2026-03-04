@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/mailsender/static/css/main.10c4642c.css",
+    "main.js": "/mailsender/static/js/main.8a0fd921.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/mailsender/static/js/453.fd2f0c4a.chunk.js",
+    "static/media/logo.svg": "/mailsender/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/mailsender/index.html",
+    "main.10c4642c.css.map": "/mailsender/static/css/main.10c4642c.css.map",
+    "main.8a0fd921.js.map": "/mailsender/static/js/main.8a0fd921.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/mailsender/static/js/453.fd2f0c4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.10c4642c.css",
+    "static/js/main.8a0fd921.js"
+  ]
+}
